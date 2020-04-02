@@ -1,1 +1,1 @@
-Welcome to the Gas_sensor wiki!
+Bienvenido a la Wiki del proyecto Sensor de Gas para medición de calidad de combustión de un motor. 
